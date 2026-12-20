@@ -18,8 +18,60 @@ Project Goals
 - Explore EGRF sequence and structure.
 - Learn to use bioinformatic databases and visualization tools.
 - Investigate and explore the relationship between protein structure and cancer biology.
-  
+
+
+Biological background Functions: EGFR 
+
+WHAT is EGFR?
+
+EGFR(epidermal growth factor receptor) is a receptor tyrosine kinase located on the cell. It receives signal from the outside of the cell and activates intercellular signaling pathways.
+
+Ligand binding and Activation.
+- EGF is a ligand that binds to EGFR
+- Ligand binding promotes  receptor dimerization (two receptors pair together )
+- Binding promotes activation of EGFR's intracellular tyrosine kinase domain.
+- EGFR phosphorylates  tyrosine residues on its partner receptor (trans-autophosporylates)
+- phosphorylated sites recruit signaling protein and activate downstream signaling cascade.
+
+Major Downstream Pathways
+- MAPK: Regulates cell growth and cell division
+- PI3K-AKT: Regulates Cell survival, growth and metabolism
+
+Other Biological Functions
+EGFR also participates in:
+- Cell proliferation
+- Cell survival
+- Cell migration
+- Cell differentiation
+
+Regulation of EFGR
+EFGR signaling can be done through
+- Endocytosis- internalization of activated EFGR from the cell surface.
+- Phosphatases- removes phosphate groups and reduce signaling activity.
+
+Additional functions 
+- EGFR can regulate cGAS-STING immune signaling through phosphorylation of STING1
+- EGFR has been implicated in entry of Hepatitis C virus entry into liver cell.
+
+GENE ONTOLOGY (GO)
+
+Gene ontology describes protein function using three different categories
+- Molecular Function (MF)- what protein does, such as tyrosine Kinase activity.
+- Biological Process(BP)- process it participates in, such as cell proliferation.
+- Cellular Component (CC)- Where it works, such as plasma membrane. 
+
+
 Tools and Resources 
+
+DATABASES
+
+UniProt: Used to explore the human EGFR protein (EGFR_HUMAN), including its biological function, sequence, protein features, and Gene Ontology annotations.
+
+Protein accession: P00533
+
+Website: https://www.uniprot.org/uniprotkb/P00533/entry
+
+
 
 to be added as the project progresses
 
