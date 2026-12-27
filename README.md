@@ -20,7 +20,7 @@ Project Goals
 - Investigate and explore the relationship between protein structure and cancer biology.
 
 
-Biological background Functions: EGFR 
+1. Biological background Functions: EGFR 
 
 WHAT is EGFR?
 
@@ -52,6 +52,7 @@ EFGR signaling can be done through
 Additional functions 
 - EGFR can regulate cGAS-STING immune signaling through phosphorylation of STING1
 - EGFR has been implicated in entry of Hepatitis C virus entry into liver cell.
+- EGFR has different isoforms, which may have different functions.
 
 GENE ONTOLOGY (GO)
 
@@ -59,6 +60,18 @@ Gene ontology describes protein function using three different categories
 - Molecular Function (MF)- what protein does, such as tyrosine Kinase activity.
 - Biological Process(BP)- process it participates in, such as cell proliferation.
 - Cellular Component (CC)- Where it works, such as plasma membrane. 
+
+2. EGFR Protein Structure
+
+Primary Structure 
+
+Primary structure of EGFR is its amino acid sequence formed by polypeptide bond. each letter in the sequence represents amino acid.
+
+The order of amino acids contribute to the protein's folding and ultimately its structure and function.
+
+IMPORTANT OBSERVATION
+
+
 
 
 Tools and Resources 
